@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>To Do List</title>
+</head>
+<body>
+    <div class="navigation">
+        <div class="upside">
+            <div class="home clicked"><p>Home</p></div>
+            <div class="home"><p>Add task</p></div>
+            <div class="home"><p>Calender</p></div>
+            <div class="home"><p>Help</p></div>
+            <div class="home"><p>Profile</p></div>
+            <div class="home"><p>Settings</p></div>
+        </div>
+        <div class="downside">
+            <button class="complaintbutton"><img src="complaint.png" alt="" class="complaint"><p>complaint?</p></button>
+            <button class="lightmodebutton"><img src="lightmode.png" alt="" class="lightmode"><p>Light Mode</p></button>
+            <button class="reviewbutton"><img src="review.png" alt="" class="review"><p>Review</p></button>
+        </div>
+    </div>
+    <div class="main">
+        <div class="notaskdiv">
+            <div class="datediv">
+                <div class="date"></div>
+                <div class="day"></div>
+                <div class="timeremain">
+                    <p>Time Remaining : </p>
+                    <div class="remainingTime"></div>
+                </div>
+            </div>
+            <div class="completiondiv">
+                <div class="progress">
+                    <p>Your Progress: </p>
+                    <div class="progressCircle">
+                        <div class="progressRing">
+                            <p style="font-size: 30px;" class="checkedTask">3</p>
+                            <hr>
+                            <p style="font-size: 30px;" class="totalTask">5</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="taskDetails">
+                    <div class="taskDetailspara"><p>➤ Today's Total Tasks : </p><p style="color: gray" class="totalTask"></p></div>
+                    <div class="taskDetailspara"><p>➤ Completed Tasks : </p><p style="color: gray" class="CompletedTask"></p></div>
+                    <div class="taskDetailspara"><p>➤ Total Priority Tasks : </p><p style="color: gray" class="totalPTask"></p></div>
+                    <div class="taskDetailspara"><p>➤ Completed Priority Tasks : </p><p style="color: gray" class="CompletedPTask"></p></div>
+                </div>
+            </div>
+        </div>
+        <div class="taskAndNotesdiv">
+            <div class="taskdiv">
+                <div class="prioritytask">
+                    <div class="prioritytaskheading">
+                        <p>Priority Tasks : </p>
+                    </div>
+                    <div class="prioritytaskdetail">
+                        <div class="Ptaskdiv">
+                            <input type="checkbox" class="Ptaskinput">
+                            <input type="text" class="Ptask ptask1" placeholder="Enter Task here">
+                            <button class="edittaskbutton"><img src="edit.png" alt="" class="edittask" title="Edit task"></button>
+                            <button class="deletetaskbutton"><img src="delete.png" alt="" class="deletetask" title="Delete task"></button>
+                        </div>
+                        <div class="Ptaskdiv">
+                            <input type="checkbox" class="Ptaskinput">
+                            <input type="text" class="Ptask ptask2" placeholder="Enter Task here">
+                            <button class="edittaskbutton"><img src="edit.png" alt="" class="edittask" title="Edit task"></button>
+                            <button class="deletetaskbutton"><img src="delete.png" alt="" class="deletetask" title="Delete task"></button>
+                        </div>
+                        <div class="Ptaskdiv">
+                            <input type="checkbox" class="Ptaskinput">
+                            <input type="text" class="Ptask ptask3" placeholder="Enter Task here">
+                            <button class="edittaskbutton"><img src="edit.png" alt="" class="edittask" title="Edit task"></button>
+                            <button class="deletetaskbutton"><img src="delete.png" alt="" class="deletetask" title="Delete task"></button>
+                        </div>
+                    </div>
+                </div>
+                <hr class="taskdivision">
+                <div class="todaysTask">
+                    <div class="prioritytaskheading">
+                        <p>To-Do Tasks : </p>
+                    </div>
+                    <div class="todotaskdetail">
+                        <div class="Ptaskdiv">
+                            <input type="checkbox" class="Ttaskinput">
+                            <input type="text" class="Ptask Ttask1" placeholder="Enter Task here">
+                            <button class="edittaskbutton"><img src="edit.png" alt="" class="edittask" title="Edit task"></button>
+                            <button class="deletetaskbutton"><img src="delete.png" alt="" class="deletetask" title="Delete task"></button>
+                        </div>
+                        <div class="Ptaskdiv">
+                            <input type="checkbox" class="Ttaskinput">
+                            <input type="text" class="Ptask Ttask2" placeholder="Enter Task here">
+                            <button class="edittaskbutton"><img src="edit.png" alt="" class="edittask" title="Edit task"></button>
+                            <button class="deletetaskbutton"><img src="delete.png" alt="" class="deletetask" title="Delete task"></button>
+                        </div>
+                        <div class="Ptaskdiv">
+                            <input type="checkbox" class="Ttaskinput">
+                            <input type="text" class="Ptask Ttask3" placeholder="Enter Task here">
+                            <button class="edittaskbutton"><img src="edit.png" alt="" class="edittask" title="Edit task"></button>
+                            <button class="deletetaskbutton"><img src="delete.png" alt="" class="deletetask" title="Delete task"></button>
+                        </div>
+                        <div class="Ptaskdiv">
+                            <input type="checkbox" class="Ttaskinput">
+                            <input type="text" class="Ptask Ttask4" placeholder="Enter Task here">
+                            <button class="edittaskbutton"><img src="edit.png" alt="" class="edittask" title="Edit task"></button>
+                            <button class="deletetaskbutton"><img src="delete.png" alt="" class="deletetask" title="Delete task"></button>
+                        </div>
+                        <div class="Ptaskdiv">
+                            <input type="checkbox" class="Ttaskinput">
+                            <input type="text" class="Ptask Ttask5" placeholder="Enter Task here">
+                            <button class="edittaskbutton"><img src="edit.png" alt="" class="edittask" title="Edit task"></button>
+                            <button class="deletetaskbutton"><img src="delete.png" alt="" class="deletetask" title="Delete task"></button>
+                        </div>
+                        <div class="Ptaskdiv">
+                            <input type="checkbox" class="Ttaskinput">
+                            <input type="text" class="Ptask Ttask6" placeholder="Enter Task here">
+                            <button class="edittaskbutton"><img src="edit.png" alt="" class="edittask" title="Edit task"></button>
+                            <button class="deletetaskbutton"><img src="delete.png" alt="" class="deletetask" title="Delete task"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="dailyNotesdiv">
+                <div class="dailyNotesHeading">
+                    <p>Daily Notes</p>
+                </div>
+                <div class="dailyNotes">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                    <input type="text">
+                </div>
+            </div>
+        </div>
+        <div class="deleteToast offside">
+          <div class="deleteToastText">
+            <img src="icons8-checkmark.svg" alt="" width="30px"><p>Task deleted successfully</p>
+          </div>
+          <div class="loader"></div>
+        </div>
+        <div class="completeToast offside">
+          <div class="completeToastText">
+            <img src="greenTick.png" alt="" width="35px"><p>Congo! Task completed</p>
+          </div>
+          <div class="loaderG"></div>
+        </div>
+        <div class="settingsHeader offside">
+            <div class="settingsName"><p>Settings</p></div>
+            <div class="settingsSearchbardiv">
+                <input type="text" class="settingsSearchbar" placeholder="What you want to search?" autocomplete="off">
+            </div>
+        </div>
+        <div class="settingsbody offside">
+            <div class="settingScroll">
+                <div class="settingOption">
+                    <p>Show Notifications</p>
+                    <div class="togglebutton">
+                        <div class="toggleswitch"></div>
+                    </div>
+                </div>
+                <div class="settingOption">
+                    <p>Turn on Dark mode</p>
+                    <div class="togglebutton">
+                        <div class="toggleswitch"></div>
+                    </div>
+                </div>
+                <div class="settingOption">
+                    <p>Store data to cloud</p>
+                    <div class="togglebutton">
+                        <div class="toggleswitch"></div>
+                    </div>
+                </div>
+                <div class="settingOption">
+                    <p>Set Date and Time</p>
+                </div>
+                <div class="settingOption">
+                    <p>Security</p>
+                </div>
+                <div class="settingOption">
+                    <p>Help and Support</p>
+                </div>
+                <div class="settingOption">
+                    <p>About</p>
+                </div>
+                <p class="loginwithanotheraccount">Log in with another account</p>                                        
+                <p class="logout">Log out</p>                                        
+            </div>                
+        </div>
+    </div>
+    <div class="complaintformdiv offside">
+        <div class="complaintformheading">
+            <p style="font-family: cursive;">Complaint Form</p>
+        </div>
+        <div class="complaintformdetails">
+            <div class="complaintType">
+                <label for="complaintType" style="font-size: 18px;">Select Complaint Type:</label>
+                <select name="complaintType" id="complaintType">
+                    <option value="" disabled selected>Select an option</option>
+                    <option value="bug">Bug/Error</option>
+                    <option value="ui">UI/UX Problem</option>
+                    <option value="security">Security Issue</option>
+                    <option value="data">Data Delete</option>
+                    <option value="feature">Feature Request</option>
+                </select>
+            </div>
+
+            <div class="prioritySection">
+                <div class="priorityText" style="font-size: 18px;">
+                    <label>Select Priority:</label>
+                </div>
+                <div class="priorityOptions">
+                    <div class="priorityinput"><input type="radio" name="priority" value="urgent"><p>It's Urgent</p></div>
+                    <div class="priorityinput"><input type="radio" name="priority" value="soon"><p>Needed to be done</p></div>
+                    <div class="priorityinput"><input type="radio" name="priority" value="later"><p>Can be done later</p></div>
+                </div>
+            </div>
+            <div class="complaintSubject">
+                <label for="subject" style="font-size: 18px;">Complaint Subject:</label>
+                <input type="text" id="subject" name="subject" placeholder="Enter a short subject...">
+            </div>
+            <div class="complaintDescription">
+                <label for="description" style="font-size: 18px;">Describe Your Complaint:</label>
+                <textarea name="description" id="description" rows="6" placeholder="Type here..."></textarea>
+            </div>
+            <div class="submitButtonDiv">
+                <button class="submitComplaint">Submit Complaint</button>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

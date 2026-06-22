@@ -1,0 +1,1019 @@
+:root{
+    --bgcolor: #F0F2BD;
+    --textcolor: rgb(44, 44, 44);
+}
+.dark-mode{
+    --bgcolor: black;
+    --textcolor: white;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+body{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--bgcolor);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    overflow: hidden;
+}
+.navigation{
+    width: 15vw;
+    height: 98%;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+}
+.upside{
+    margin-top: 15px;
+    width: 100%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+}
+.downside{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.downside button{
+    position: relative;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+    transition: transform 0.1s ease-in, background-color 0.1s ease-in;
+}
+.downside button:hover{
+    transform: scale(1.05);
+}
+.downside button p{
+    text-wrap: nowrap;
+    transform: scale(0.3);
+    background-color: #CA7842;
+    position: absolute;
+    border-radius: 5px;
+    padding: 4px;
+    box-shadow: 0px 0px 5px rgb(189, 189, 189);
+    color: white;
+    opacity: 0;
+    transition: transform 0.1s ease-in, opacity 0.1s ease-in;
+}
+.downside button:hover p{
+    opacity: 1;
+    transform: translateY(-50px) translateX(10px) scale(1.2);
+}
+.home{
+    width: 90%;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 18px;
+    color: #CA7842;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+    transition: background-color 0.1s ease-in,border 0.1s ease-in,color 0.1s ease-in,transform 0.1s ease-in;
+}
+.home:hover{
+    /* background-color: rgb(224, 190, 146);
+    color: white;
+    border: 0; */
+    transform: scale(1.05);
+}
+.clicked{
+    background-color: #ca7842;
+    color: white;
+}
+.main{
+    width: 83.5%;
+    height: 98%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    transition: filter 0.1s ease-in;
+    position: relative;
+}
+.notaskdiv{
+    width: 100%;
+    height: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.datediv{
+    width: 48%;
+    height: 100%;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+    transition: transform 0.2s ease-in,opacity 0.2s ease-in;
+}
+.datediv.offside{
+    transform: translateX(-50px);
+    opacity: 0;
+    z-index: -1;
+}
+.completiondiv{
+    width: 48%;
+    height: 100%;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+    transition: transform 0.2s ease-in,opacity 0.2s ease-in;
+}
+.completiondiv.offside{
+    transform: translateY(-50px);
+    opacity: 0;
+    z-index: -1;
+}
+.date{
+    font-size: 50px;
+    color: #CA7842;
+}
+.day{
+    color: rgb(224, 190, 146);
+}
+.timeremain{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+.timeremain p{
+    color: gray;
+}
+.complaint{
+    width: 30px;
+    filter: invert(0.4);
+    transition: filter 0.1s ease-in;
+}
+.complaintbutton.clicked{
+    background-color: #CA7842;
+}
+.complaintbutton.clicked .complaint{
+    filter: invert(1);
+}
+.lightmode{
+    width: 35px;
+    filter: invert(0.4);
+}
+.review{
+    width: 35px;
+    filter: invert(0.4);
+}
+.progress{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.progress p{
+    color: gray;
+    font-size: 19px;
+    text-wrap: nowrap;
+}
+.progressCircle{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.progressRing{
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    border: 2px solid rgb(224, 190, 146);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+.progressRing hr{
+    width: 50%;
+}
+.taskAndNotesdiv{
+    width: 98.2%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.taskdiv{
+    /* width: 98.2%; */
+    width: 63%;
+    height: 100%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    transition: transform 0.2s ease-in,opacity 0.2s ease-in;
+}
+.taskdiv.offside{
+    transform: translateY(50px);
+    opacity: 0;
+    z-index: -1;
+}
+.taskDetails{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 5%;
+}
+.taskDetailspara{
+    width: 100%;
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #CA7842;
+}
+.prioritytask{
+    width: 100%;
+    height: 30%;
+    /* margin-top: 10px; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.prioritytaskheading{
+    width: 20%;
+    height: 100%;
+    color: #CA7842;
+    font-size: 25px;
+    text-wrap: nowrap;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.prioritytaskdetail{
+    width: 75%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+.todotaskdetail{
+    width: 75%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+.Ptaskdiv{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+    transition: transform 0.1s ease-in;
+}
+.Ptask{
+    width: 77%;
+    height: 60%;
+    color: rgb(42, 42, 42);
+    border: 0;
+    outline: none;
+    font-size: 16px;
+    /* border-bottom:1px solid gray; */
+    transition: text-decoration 0.1s ease-in,text-decoration-color 0.1s ease-in,color 0.1s ease-in;
+}
+.checkedPTask{
+    text-decoration: line-through;
+    text-decoration-color: gray;
+    color: gray;
+}
+.Ptaskdiv:hover{
+    transform: scale(1.02);
+}
+.Ptaskinput{
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 20px;
+    height: 20px;
+    background-color: rgb(216, 216, 216);
+    border-radius: 5px;
+    position: relative;
+}
+.Ptaskinput:checked {
+    background-color: #CA7842;
+}
+.Ptaskinput:checked::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 7px;
+    width: 4px;
+    height: 9px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+.Ttaskinput{
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 20px;
+    height: 20px;
+    background-color: rgb(216, 216, 216);
+    border-radius: 5px;
+    position: relative;
+}
+.Ttaskinput:checked {
+    background-color: #CA7842;
+}
+/* .Ttaskinput:checked + .Ptask{
+    text-decoration-color: gray;
+    color: gray;
+} */
+.Ttaskinput:checked::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 7px;
+    width: 4px;
+    height: 9px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+.edittaskbutton{
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    border: 0;
+    opacity: 0;
+    transition: opacity 0.1s ease-in;
+}
+.edittaskbutton:hover{
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px gray;
+}
+.deletetaskbutton{
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    opacity: 0;
+    border: 0;
+    transition: opacity 0.1s ease-in;
+}
+.deletetaskbutton:hover{
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px gray;
+}
+.edittask{
+    width: 20px;
+    height: 20px;
+    filter: invert(0.3);
+}
+.Ptaskdiv:hover .edittaskbutton{
+    opacity: 1;
+}
+.Ptaskdiv:hover .deletetaskbutton{
+    opacity: 1;
+}
+.deletetask{
+    width: 20px;
+    height: 20px;
+    filter: invert(0.3);
+}
+.todaysTask{
+    width: 100%;
+    height: 60%;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.taskdivision{
+    width: 95%;
+    height: 2px;
+    border: none;
+    background-color: rgb(225, 225, 225);
+}
+.dailyNotesdiv{
+    width: 35%;
+    height: 100%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    transition: transform 0.2s ease-in,opacity 0.2s ease-in;
+}
+.dailyNotesdiv.offside{
+    transform: translateX(50px);
+    opacity: 0;
+    z-index: -1;
+}
+.dailyNotesHeading{
+    width: 100%;
+    height: 13%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    top: 0;
+    left: 0;
+    background-color: #CA7842;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 3px 10px rgb(210, 210, 210);
+}
+.dailyNotesHeading p{
+    font-size: 24px;
+    font-family: cursive;
+    color: white;
+}
+.dailyNotes{
+    width: 100%;
+    height: 85%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+.dailyNotes input{
+    width: 90%;
+    height: 5%;
+    font-size: 16px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(34, 34, 34);
+    border: 0;
+    outline: 0;
+    border-bottom: 1px solid gray;
+}
+.deleteToast{
+    position: absolute;
+    /* top: 20px;
+    left: 50%; */
+    bottom: 30px;
+    right: 30px;
+    width: 350px;
+    height: 75px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: white;
+    border-left: 5px solid red;
+    color: red;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+    padding-left: 10px;
+    box-shadow: 0px 3px 10px rgb(210, 210, 210);
+    transition: transform 0.2s ease-in,opacity 0.2s ease-in;
+}
+.deleteToast.offside{
+    transform: translateY(50px);
+    opacity: 0;
+    z-index: -1;
+}
+.deleteToastText{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+.completeToast{
+    position: absolute;
+    /* top: 20px;
+    left: 50%; */
+    bottom: 30px;
+    right: 30px;
+    width: 350px;
+    height: 75px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: white;
+    border-left: 5px solid green;
+    color: green;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+    padding-left: 10px;
+    box-shadow: 0px 3px 10px rgb(210, 210, 210);
+    transition: transform 0.2s ease-in,opacity 0.2s ease-in;
+}
+.completeToast.offside{
+    transform: translateY(50px);
+    opacity: 0;
+    z-index: -1;
+}
+.completeToastText{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+.loader{
+    width: 0;
+    height: 5px;
+    background: linear-gradient(90deg, white, red);
+}
+.loaderG{
+    width: 0;
+    height: 5px;
+    background: linear-gradient(90deg, white, green);
+}
+.loading{
+    animation: loadingT 2s linear forwards;
+}
+@keyframes loadingT {
+    100%{
+        width: 100%;
+    }
+}
+
+/* complaint form */
+.complaintformdiv{
+    width: 50%;
+    height: 550px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    z-index: -1;
+    transition: transform 0.2s ease-in,opacity 0.2s ease-in;
+}
+.complaintformdiv.offside{
+    transform: translateX(-50px);
+    opacity: 0;
+}
+.complaintformheading{
+    width: 100%;
+    height: 60px;
+    font-size: 25px;
+    font-family: cursive;
+    color: white;
+    background-color: #CA7842;
+    border-radius: 10px 10px 0px 0px;
+    box-shadow: 0px 5px 10px rgb(210, 210, 210);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.complaintformdetails{
+    width: 95%;
+    height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.complaintformdetails label{
+    color: #CA7842;
+    margin-right: 15px;
+}
+.complaintformdetails select{
+    color: rgb(32, 32, 32);
+    width: 150px;
+    outline: 0;
+    border: 0;
+    border-bottom: 1px solid gray;
+}
+.prioritySection{
+    width: 100%;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+.priorityOptions{
+    height: 100%;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 15px;
+    justify-content: space-between;
+}
+.priorityinput{
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 5px;
+    color: rgb(37, 37, 37);
+}
+.complaintSubject {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.complaintSubject label {
+    color: #CA7842;
+}
+.complaintSubject input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline-color: #CA7842;
+    font-family: inherit;
+}
+.complaintDescription {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.complaintDescription label {
+    color: #CA7842;
+}
+.complaintDescription textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    resize: none;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline-color: #CA7842;
+    font-family: inherit;
+}
+.submitButtonDiv {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.submitComplaint {
+    padding: 10px 20px;
+    background-color: #CA7842;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0px 2px 10px rgb(210, 210, 210);
+    transition: transform 0.1s ease-in;
+}
+.submitComplaint:hover {
+    transform: scale(1.05);
+}
+
+/* For settings */
+.settingsHeader{
+    position: absolute;
+    width: 97%;
+    height: 75px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0px 2px 10px rgb(210, 210, 210);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.2s ease-in;
+}
+.settingsHeader.offside{
+    transform: translateX(50px);
+    opacity: 0;
+    z-index: -1;
+}
+.settingsName{
+    height: 100%;
+    width: 15%;
+    font-size: 30px;
+    color: #CA7842;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.settingsSearchbardiv{
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.settingsSearchbar{
+    width: 90%;
+    height: 50%;
+    border: 1px solid gray;
+    border-radius: 20px;
+    padding-left: 10px;
+    outline: 0;
+}
+.settingsSearchbar:focus,
+.settingsSearchbar:hover{
+    border: 1px solid #CA7842;
+}
+.settingsbody{
+    position: absolute;
+    width: 97%;
+    height: 650px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgb(210, 210, 210);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: scroll;
+    padding: 20px 0;
+    transition: all 0.2s ease-in;
+}
+.settingsbody.offside{
+    transform: translateX(-50px);
+    opacity: 0;
+    z-index: -1;
+}
+.settingScroll{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.settingOption{
+    width: 95%;
+    height: 55px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(210, 210, 210);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    font-size: 17px;
+    color: rgb(44, 44, 44);
+    transition: transform 0.1s ease-in;
+}
+.settingOption:hover{
+    transform: scale(1.01);
+}
+.settingsbody::-webkit-scrollbar {
+    width: 8px;
+}
+.settingsbody::-webkit-scrollbar-thumb {
+    background-color: rgb(210, 210, 210);
+    border-radius: 10px;
+}
+.settingsbody::-webkit-scrollbar-track {
+    border-radius: 10px;
+}
+.togglebutton{
+    width: 65px;
+    height: 35px;
+    border-radius: 99px;
+    background-color: rgb(210, 210, 210);
+    box-shadow: 0px 0px 5px rgb(210, 210, 210);
+    display: flex;
+    align-items: center;
+    position: relative;
+    transition: background-color 0.1s ease-in;
+}
+.toggleswitch{
+    position: absolute;
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    background-color: white;
+    transition: left 0.1s ease-in-out;
+}
+.loginwithanotheraccount{
+    cursor: pointer;
+}
+.loginwithanotheraccount:hover{
+    color: #CA7842;
+    text-decoration: underline;
+}
+.logout{
+    cursor: pointer;
+}
+.logout:hover{
+    color: #CA7842;
+    text-decoration: underline;
+}
+
+
+
+/* for responsive UI */
+@media (max-width: 1320px) {
+    .progress{
+        width: 30%;
+    }
+    .taskDetails{
+        width: 50%;
+    }
+    .progress>p{
+        display: none;
+    }
+    .taskAndNotesdiv hr{
+        display: none;
+    }
+    .prioritytaskheading{
+        width: 20%;
+        font-size: 20px;
+    }
+    .prioritytaskdetail{
+        width: 77%;
+    }
+    .todotaskdetail{
+        width: 77%;
+    }
+}
+
+@media (max-width : 1260px) {
+    .Ptaskdiv{
+        height: 35px;
+    }
+    .Ptask{
+        font-size: 15px;
+        width: 73%;
+    }
+}
+
+@media (max-width: 1150px) {
+    .datediv{
+        width: 49%;
+    }
+    .completiondiv{
+        width: 49%;
+    }
+    .taskDetails{
+        width: 55%;
+    }
+    .taskdiv{
+        width: 64%;
+    }
+    .dailyNotesdiv{
+        width: 35%;
+    }
+}
+
+@media (max-width: 1000px){
+    .dailyNotesdiv{
+        display: none;
+    }
+    .taskdiv{
+        width: 100%;
+    }
+}
+
+@media (max-width: 450px) {
+    body{
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0;
+    }
+    .navigation{
+        margin-top: 10px;
+        width: 97%;
+        height: 8%;
+        justify-content: center;
+        align-items: start;
+        overflow-x: auto;
+    }
+    .upside{
+        left: 0;
+        margin: 0;
+        margin: 0 10px;
+        width: auto;
+        flex-direction: row;
+        justify-content: center;
+        gap: 10px;
+    }
+    .navigation::-webkit-scrollbar {
+        display: none;             /* Chrome, Safari, Opera */
+    }
+    .home{
+        width: 90px;
+        min-width: 0; 
+        height: 90%;
+        white-space: nowrap;
+    }
+    .downside{
+        display: none;
+    }
+    .main{
+        width: 97%;
+        height: 90%;
+        gap: 10px;
+    }
+    .notaskdiv{
+        width: 100%;
+        height: 20%;
+    }
+    .date{
+        font-size: 30px;
+    }
+    .taskDetails{
+        display: none;
+    }
+    .progress{
+        width: 100%;
+        flex-direction: column;
+    }
+    .progressCircle{
+        width: 100%;
+        height: 100%;
+    }
+    .progressRing{
+        width: 125px;
+        height: 125px;
+    }
+    .taskAndNotesdiv{
+        width: 98.2%;
+        height: 80%;
+        align-items: start;
+    }
+    .taskAndNotesdiv::-webkit-scrollbar {
+        display: none;             /* Chrome, Safari, Opera */
+    }
+    .taskdiv{
+        width: 100%;
+        height: 525px;
+    }
+    .taskdiv hr{
+        display: none;
+    }
+    .prioritytask{
+        height: 35%;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .prioritytaskheading{
+        width: 100%;
+        height: auto;
+    }
+    .todaysTask{
+        height: 65%;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .prioritytaskheading{
+        width: 100%;
+    }
+    .prioritytaskdetail{
+        width: 90%;
+    }
+    .todotaskdetail{
+        width: 90%;
+    }
+    .dailyNotesdiv{
+        width: 100%;
+        height: 525px;
+        display: none;
+    }
+    .Ptask{
+        width: 65%;
+    }
+}
